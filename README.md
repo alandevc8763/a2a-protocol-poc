@@ -10,9 +10,17 @@ As AI evolves from "Chatbots" to "Autonomous Agents", the bottleneck becomes **i
 
 ---
 
-## 🏗️ Architecture: The Three-Layer Loop
+### 🏗️ Architecture: The Three-Layer Loop
 
 The protocol operates in a closed-loop cycle:
+
+```mermaid
+graph TD
+    A[Discovery: Semantic Handshake] -->|Match Found| B[Agreement: Micro-Contract Negotiation]
+    B -->|Contract Signed| C[Execution: Agent Task Fulfillment]
+    C -->|Proof of Execution| D[Settlement: Value Exchange]
+    D -->|Loop Reset| A
+```
 
 ### 1. Semantic Handshake (Discovery) 🤝
 Instead of searching for a specific API endpoint, agents broadcast **Requirement Requests**.

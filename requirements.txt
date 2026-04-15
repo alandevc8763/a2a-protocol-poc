@@ -1,0 +1,10 @@
+# A2A Protocol PoC
+A minimal proof of concept for Agent-to-Agent interoperability.
+
+## Requirements
+- Python 3.10+
+
+## Installation
+```bash
+pip install -r requirements.txt
+```
